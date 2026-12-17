@@ -1,0 +1,34 @@
+{
+    "permissions": {
+        "allow": [
+            "Bash(./vendor/bin/sail test:*)",
+            "Bash(./vendor/bin/sail artisan test:*)"
+        ],
+        "deny": [
+            "Read(./.env)",
+            "Read(./.env.local)",
+            "Read(./.env.*.local)",
+            "Read(./.env.production)",
+            "Read(./.env.testing)",
+            "Edit(/docs/request.md)",
+            "Bash(rm *docs/request.md*)",
+            "Bash(mv *docs/request.md*)",
+            "Bash(cp *docs/request.md*)"
+        ]
+    },
+    "hooks": {
+        "PostToolUse": [
+            {
+                "matcher": "Edit|Write",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "cd \"$CLAUDE_PROJECT_DIR\" && grep -qE '\"file_path\" *: *\"[^\"]*\\.php\"' && { out=$(./vendor/bin/sail test 2>&1) || { echo \"$out\" >&2; exit 2; }; } || true",
+                        "timeout": 300,
+                        "statusMessage": "テストを実行中..."
+                    }
+                ]
+            }
+        ]
+    }
+}
