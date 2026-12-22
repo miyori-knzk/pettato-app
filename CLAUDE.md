@@ -40,7 +40,7 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 | 未確定の点と、置いている想定       | `docs/questions.md`                                                                        |
 | 画面の一覧・項目・遷移             | `docs/screen-list.md`、`docs/screen-items.md`、`docs/screen-transitions.md`                |
 | エンティティと関係                 | `docs/concept.md`                                                                          |
-| テーブル・つながり・機能ごとの操作 | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`（まだ無い）       |
+| テーブル・つながり・機能ごとの操作 | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`                   |
 | URI・ルート名・コントローラー      | `docs/routing.md`（まだ無い）                                                              |
 | 誰が何をできるか                   | `docs/permission-matrix.md`（まだ無い）                                                    |
 | 入力チェックとメッセージ           | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い）  |
