@@ -30,7 +30,7 @@ flowchart LR
     browser --> fortifyController
     policy --> model[モデル]
     action --> model
-    model <--> db
+    model --> db
     controller --> view[ビュー<br>Blade]
     fortifyController --> view
     view --> browser
@@ -41,6 +41,7 @@ flowchart LR
     fortifyController -- 再設定のメール --> mailserver
 ```
 
+- 矢印は呼ぶ向き。返事の向きは描かない。ビュー → ブラウザ だけは、画面を返す向き
 - 画面の流れは2つある。自分で書く画面と、Fortify が用意する画面。どちらも、最後はビュー（Blade）で画面を返す
 - タイマーの流れは、画面がない。時刻が来たらコマンドが動き、モデルを使ってポイントを足したり、メールを送ったりする
 
