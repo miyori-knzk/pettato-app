@@ -32,25 +32,25 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 
 ### 決めごとの在りか
 
-| 決めごと                           | 在りか                                                                                     |
-| ---------------------------------- | ------------------------------------------------------------------------------------------ |
-| 元の要件（依頼文）                 | `docs/request.md`                                                                          |
-| 作る機能と、作らないもの           | `docs/feature-list.md`                                                                     |
-| だれが何をするか（ユースケース）   | `docs/use-cases.md`                                                                        |
-| 未確定の点と、置いている想定       | `docs/questions.md`                                                                        |
-| 画面の一覧・項目・遷移             | `docs/screen-list.md`、`docs/screen-items.md`、`docs/screen-transitions.md`                |
-| エンティティと関係                 | `docs/concept.md`                                                                          |
-| テーブル・つながり・機能ごとの操作 | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`                   |
-| クラスと、できること               | `docs/class-diagram.md`                                                                    |
-| アプリの層の構造                   | `docs/architecture.md`                                                                     |
-| URI・ルート名・コントローラー      | `docs/routing.md`（まだ無い）                                                              |
-| 誰が何をできるか                   | `docs/permission-matrix.md`                                                                |
-| 入力チェックとメッセージ           | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い）  |
-| 例外の扱い                         | `docs/error-handling.md`                                                                   |
-| 処理の流れ・状態遷移               | `docs/sequence-diagrams.md`、`docs/state-transitions.md`                                   |
-| テスト                             | `docs/test-viewpoints.md`（網羅）、`docs/acceptance-criteria.md`（手で試す分・まだ無い）   |
-| テストケース                       | `docs/test-cases.md`                                                                       |
-| コマンド・環境                     | `composer.json`、`package.json`、`compose.yaml`、`phpunit.xml`、`pint.json`                |
+| 決めごと                             | 在りか                                                                                    |
+| ------------------------------------ | ----------------------------------------------------------------------------------------- |
+| 元の要件（依頼文）                   | `docs/request.md`                                                                         |
+| 作る機能と、作らないもの、実装の順序 | `docs/feature-list.md`                                                                    |
+| だれが何をするか（ユースケース）     | `docs/use-cases.md`                                                                       |
+| 未確定の点と、置いている想定         | `docs/questions.md`                                                                       |
+| 画面の一覧・項目・遷移               | `docs/screen-list.md`、`docs/screen-items.md`、`docs/screen-transitions.md`               |
+| エンティティと関係                   | `docs/concept.md`                                                                         |
+| テーブル・つながり・機能ごとの操作   | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`                  |
+| クラスと、できること                 | `docs/class-diagram.md`                                                                   |
+| アプリの層の構造                     | `docs/architecture.md`                                                                    |
+| URI・ルート名・コントローラー        | `docs/routing.md`（まだ無い）                                                             |
+| 誰が何をできるか                     | `docs/permission-matrix.md`                                                               |
+| 入力チェックとメッセージ             | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い） |
+| 例外の扱い                           | `docs/error-handling.md`                                                                  |
+| 処理の流れ・状態遷移                 | `docs/sequence-diagrams.md`、`docs/state-transitions.md`                                  |
+| テスト                               | `docs/test-viewpoints.md`（網羅）、`docs/acceptance-criteria.md`（手で試す分・まだ無い）  |
+| テストケース                         | `docs/test-cases.md`                                                                      |
+| コマンド・環境                       | `composer.json`、`package.json`、`compose.yaml`、`phpunit.xml`、`pint.json`               |
 
 設計書どうしは ID でつながっている：`SC-01`（画面一覧）、`F-01`（機能）、`UC-01`（ユースケース）、`Q-01`（確認事項）、`TP-04-1`（テスト観点）、`TC-01`（テストケース）。
 
