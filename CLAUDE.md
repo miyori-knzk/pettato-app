@@ -42,6 +42,7 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 | エンティティと関係                 | `docs/concept.md`                                                                          |
 | テーブル・つながり・機能ごとの操作 | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`                   |
 | クラスと、できること               | `docs/class-diagram.md`                                                                    |
+| アプリの層の構造                   | `docs/architecture.md`                                                                     |
 | URI・ルート名・コントローラー      | `docs/routing.md`（まだ無い）                                                              |
 | 誰が何をできるか                   | `docs/permission-matrix.md`（まだ無い）                                                    |
 | 入力チェックとメッセージ           | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い）  |
@@ -60,9 +61,11 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 
 流れは ルート → コントローラー → FormRequest・Policy → モデル → ビュー。
 
+ログイン・ログアウト・ユーザー登録・パスワード再設定は Laravel Fortify で作る。ルートとコントローラーは Fortify が用意し、処理は `app/Actions/Fortify/` の Action に書く。層の図は `docs/architecture.md`。
+
 ## 開発ルール
 
-- バリデーションは必ず FormRequest に分ける
+- バリデーションは必ず FormRequest に分ける（Fortify の画面だけは例外で、`app/Actions/Fortify/` の Action の中に書く）
 - 認可は必ず Policy に書き、コントローラーの `$this->authorize()` で適用する（ミドルウェアでは行わない）
 - コントローラーは受付と返却に専念し、複雑な処理はモデルかサービスクラスへ
 - コントローラー・モデル・FormRequest・Policy のメソッドには、引数と戻り値の型を書く。リレーションは `HasMany` などの具体的な型にする
