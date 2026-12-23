@@ -96,7 +96,7 @@ sequenceDiagram
     participant app as アプリ
     participant db as データベース
 
-    timer->>app: 7:30（夜は20:30）になった
+    timer->>app: 7:31（夜は20:31）になった
     app->>db: 子供を読む（children）
     loop 子供1人ずつ
         app->>db: その子の朝（夜）の割り当てと、今日のチェックの記録を読む
@@ -125,7 +125,7 @@ sequenceDiagram
     participant db as データベース
     participant mail as メールサーバー
 
-    timer->>app: 7:30（夜は20:30）になった
+    timer->>app: 7:31（夜は20:31）になった
     app->>db: ユーザーを読む（users）
     loop ユーザー（家族）1つずつ
         app->>db: その家族の子供・割り当て・今日のチェックの記録・メール送信先を読む
