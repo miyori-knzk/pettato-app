@@ -43,7 +43,7 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 | テーブル・つながり・機能ごとの操作   | `docs/table-definitions.md`、`docs/er-diagram.md`、`docs/crud-matrix.md`                  |
 | クラスと、できること                 | `docs/class-diagram.md`                                                                   |
 | アプリの層の構造                     | `docs/architecture.md`                                                                    |
-| URI・ルート名・コントローラー        | `docs/routing.md`（まだ無い）                                                             |
+| URI・ルート名・コントローラー        | `docs/routing.md`                                                                         |
 | 誰が何をできるか                     | `docs/permission-matrix.md`                                                               |
 | 入力チェックとメッセージ             | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い） |
 | 例外の扱い                           | `docs/error-handling.md`                                                                  |
