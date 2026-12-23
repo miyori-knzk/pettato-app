@@ -48,7 +48,7 @@ pint は `--dirty` を付けて実行する（付けないと、触っていな�
 | 入力チェックとメッセージ             | `docs/screen-input-checks.md`、`docs/messages.md`、`docs/validation-rules.md`（まだ無い） |
 | 例外の扱い                           | `docs/error-handling.md`                                                                  |
 | 処理の流れ・状態遷移                 | `docs/sequence-diagrams.md`、`docs/state-transitions.md`                                  |
-| テスト                               | `docs/test-viewpoints.md`（網羅）、`docs/acceptance-criteria.md`（手で試す分・まだ無い）  |
+| テスト                               | `docs/test-viewpoints.md`（網羅）、`docs/acceptance-criteria.md`（手で試す分）            |
 | テストケース                         | `docs/test-cases.md`                                                                      |
 | コマンド・環境                       | `composer.json`、`package.json`、`compose.yaml`、`phpunit.xml`、`pint.json`               |
 
